@@ -3,7 +3,7 @@ line 2
 line 3
 line 4
 line five
-line 6
+line six
 line 7
 line 8
 line 9
